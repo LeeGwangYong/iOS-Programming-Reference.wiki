@@ -1,1 +1,1 @@
-Welcome to the iOS-Programming-Reference wiki!
+iOS 개발과 관련된, 공부해야할 것들에 대해 모아놓은 repository입니다.
